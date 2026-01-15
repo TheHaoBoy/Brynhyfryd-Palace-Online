@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Brynhyfryd Palace</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <!-- Favicon -->
+    <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90' fill='%23c62828'>⛵</text></svg>">
+        
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Header Section -->
+    <header>
+        <div class="container">
+            <h1>Brynhyfryd Palace</h1>
+            <p class="tagline">Cantonese & Mandarin Style Takeaway</p>
+
+            <!-- Payment and Service Info -->
+            <div class="header-info">
+                <div class="info-item">
+                    <i class="fas fa-money-bill-wave"></i>
+                    <span>Cash Only - No Card Payments</span>
+                </div>
+                <div class="info-item">
+                    <i class="fas fa-walking"></i>
+                    <span>Takeaway Available </span>
+                </div>
+                <div class="info-item">
+                    <i class="fas fa-car"></i>
+                    <span>Home Delivery Available </span>
+                </div>
+            </div>
+
+            <div class="header-btns">
+                <a href="#menu" class="btn">View Our Menu</a>
+            </div>
+        </div>
+    </header>
+ 
+    <!-- Allergy Notice -->
+    <section id="about">
+        <div class="container">
+            <h2>Allergy Notice</h2>
+            <div class="about-content">
+                <div class="about-text">
+                    <p>
+                        Most of our dishes contain CELERY, CEREALS CONTAINING GLUTEN, CRUSTACEANS, EGG, FISH, LUPIN, MILK,
+                        MOLLUSCS, MUSTARD, NUTS, PEANUTS, SESAME SEEDS, SOYA, SULPHUR DIOXIDE which some people may have a reaction to.
+                    </p>
+                    <p> 
+                        Please inform our staff before ordering if you suffer from any food allergies. We will do our best to advise you.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Menu Section -->
+    <section id="menu">
+        <div class="container">
+            <h2>Our Menu</h2>
+            <div class="menu-categories">
+                <button class="category-btn active" data-category="all">All Items</button>
+                <button class="category-btn" data-category="starters">Starter</button>
+                <button class="category-btn" data-category="chicken">Chicken</button>
+                <button class="category-btn" data-category="beef">Beef</button>
+                <button class="category-btn" data-category="king-prawn">King Prawn</button>
+                <button class="category-btn" data-category="roast-pork">Roast Pork</button>
+                <button class="category-btn" data-category="roast-duck">Roast Duck</button>
+                <button class="category-btn" data-category="sweet-chilli">Sweet Chilli</button>
+                <button class="category-btn" data-category="fried-rice">Fried Rice</button>
+                <button class="category-btn" data-category="chow-mein">Chow Mein</button>
+                <button class="category-btn" data-category="chop-suey">Chop Suey</button>
+                <button class="category-btn" data-category="sweet-sour">Sweet & Sour</button>
+                <button class="category-btn" data-category="foo-yung">Foo Yung</button>
+                <button class="category-btn" data-category="curry">Curry</button>
+                <button class="category-btn" data-category="english">English</button>
+                <button class="category-btn" data-category="extra">Extra Portions</button>
+                <button class="category-btn" data-category="special-set">Special Set Dinners</button>
+            </div>
+            <div class="menu-items" id="menuItemsContainer">
+                <!-- Menu items will be loaded here dynamically -->
+                <div class="loading">Loading menu...</div>
+            </div>
+        </div>
+
+        <!-- Lanterns as background elements -->
+        <div class="lantern-background">
+            <div class="lantern l1"></div>
+            <div class="lantern l2"></div>
+            <div class="lantern l3"></div>
+            <div class="lantern l4"></div>
+            <div class="lantern l5"></div>
+            <div class="lantern l6"></div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact">
+        <div class="container">
+            <h2>Contact Us</h2>
+            <div class="contact-content">
+                <div class="contact-info">
+                    <div class="contact-details">
+                        <h3>Get In Touch</h3>
+                        <div class="contact-item">
+                            <i class="fas fa-map-marker-alt"></i>
+                            <div> 
+                                <p><a href="https://maps.app.goo.gl/oT1XFUYbfDxe1ChVA">130 Eaton Road, Brynhyfryd, Swansea, SA5 9JL</a></p>
+                            </div>
+                        </div>
+                        <div class="contact-item">
+                            <i class="fas fa-phone"></i>
+                            <div>
+                                <p><a href="tel:01792456688">01792 456 688</a></p>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="opening-hours">
+                        <h3>Opening Hours</h3>
+                        <table class="hours-table">
+                            <tr>
+                                <td>Monday</td>
+                                <td>Closed</td>
+                            </tr>
+                            <tr>
+                                <td>Tuesday - Thursday</td>
+                                <td>17:00 - 23:00</td>
+                            </tr>
+                            <tr>
+                                <td>Friday</td>
+                                <td>17:00 - 23:30</td>
+                            </tr>
+                            <tr>
+                                <td>Saturday</td>
+                                <td>17:00 - 23:30</td>
+                            </tr>
+                            <tr>
+                                <td>Sunday</td>
+                                <td>17:30 - 23:00</td>
+                            </tr>
+                            <tr>
+                                <td>Bank Holiday Monday</td>
+                                <td>Open - then Closed on Wednesday on that Week!</td>
+                            </tr>
+                        </table>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <h3>Brynhyfryd Palace</h3>
+            <p>Cantonese & Mandarin Style Takeaway</p>
+            
+            <p class="copyright">&copy; 2026 Brynhyfryd Palace & Hao Lun Lin. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <!-- Snow Container -->
+    <div id="snow-container"></div>
+
+    <!-- Interactive Lanterns Container -->
+    <div id="interactive-lanterns"></div>
+    
+    <!-- JavaScript -->
+    <script src="script.js"></script>
+    
+</body>
+
+</html>
+
